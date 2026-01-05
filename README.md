@@ -1,0 +1,1 @@
+# python-program-to-find-the-number-is-geometric-mean-of-number
